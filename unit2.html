@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第二单元 水 · 科学三年级上册拆书</title>
+  <meta name="description" content="《科学》三年级上册第二单元《水》拆书笔记：蒸发、凝结、沸腾、结冰、熔化、溶解与分离，配分子动画和溶解比赛。">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="theme-water" data-page="unit" data-md="拆书/第二单元-水.md">
+  <div class="progress-bar"><span></span></div>
+
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="logo">📚</span>
+      <span class="brand-text">科学拆书小课堂</span>
+    </a>
+    <nav class="topnav" aria-label="导航">
+      <a href="index.html">🏠 首页</a>
+      <a href="unit1.html">🌦️ 天气</a>
+      <a href="unit2.html" class="active">💧 水</a>
+      <a href="unit3.html">🏃 运动</a>
+    </nav>
+  </header>
+
+  <header class="unit-hero">
+    <div class="unit-floaties" aria-hidden="true">
+      <span>💧</span><span>🧊</span><span>☁️</span><span>🫧</span>
+    </div>
+    <div class="unit-hero-inner">
+      <span class="unit-badge">第二单元 · 8 课</span>
+      <h1>水</h1>
+      <p class="unit-question">💧 单元大问题：水会变成什么？水还能做什么？</p>
+      <p class="unit-meta">跟着小水滴旅行：看它在冰、水、水蒸气之间变来变去，再学会溶解和分离的小魔法。</p>
+    </div>
+  </header>
+
+  <section class="lab" id="lab">
+    <div class="lab-head">🎮 动画小实验 <span class="pill">动手玩一玩</span></div>
+    <div class="demo-grid">
+
+      <div class="demo-card demo-wide" id="demo-states">
+        <h3>🧊 → 💧 → ☁️ 水的三态变化</h3>
+        <p class="demo-tip">点下面的按钮，看看水分子在冰、水、水蒸气里分别是怎样排队的。</p>
+        <canvas id="states-canvas" width="600" height="300"></canvas>
+        <div class="demo-buttons">
+          <button class="demo-btn active" data-state="ice">🧊 冰（0℃ 以下）</button>
+          <button class="demo-btn" data-state="water">💧 水（常温）</button>
+          <button class="demo-btn" data-state="steam">☁️ 水蒸气（100℃）</button>
+        </div>
+        <div class="states-caption" id="states-caption">🧊 冰（固态）：水分子排列得整整齐齐……</div>
+      </div>
+
+      <div class="demo-card demo-wide" id="demo-dissolve">
+        <h3>🧂 溶解比赛：谁先溶解完？</h3>
+        <p class="demo-tip">左边搅拌，右边不搅拌，食盐一样多、水一样多。点“开始比赛”，看看哪一杯先溶解完。</p>
+        <canvas id="dissolve-canvas" width="600" height="280"></canvas>
+        <div class="demo-buttons">
+          <button class="demo-btn solid" id="dissolve-start">▶ 开始比赛</button>
+          <button class="demo-btn" id="dissolve-temp">❄️ 常温水（点击换热水）</button>
+        </div>
+        <div class="demo-result" id="dissolve-result">点「开始比赛」，看看哪杯食盐先溶解完。</div>
+      </div>
+
+    </div>
+  </section>
+
+  <main class="page">
+    <div class="content-layout">
+      <nav class="toc" id="toc" aria-label="本单元目录"></nav>
+      <article class="md-body" id="md-content">
+        <div class="loading">正在翻开课本…</div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="f-links">
+      <a href="index.html">🏠 返回首页</a>
+      <a href="unit1.html">🌦️ 第一单元 天气</a>
+      <a href="unit3.html">🏃 第三单元 物体的运动</a>
+      <a href="拆书/第二单元-水.md">📝 本单元 Markdown</a>
+    </div>
+    <p>📚 《科学》三年级上册 · 第二单元 水 · 拆书小课堂</p>
+  </footer>
+
+  <button class="to-top" aria-label="回到顶部">↑</button>
+
+  <script src="assets/vendor/marked.min.js"></script>
+  <script src="assets/vendor/mermaid.min.js"></script>
+  <script src="assets/demos.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

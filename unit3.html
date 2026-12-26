@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第三单元 物体的运动 · 科学三年级上册拆书</title>
+  <meta name="description" content="《科学》三年级上册第三单元《物体的运动》拆书笔记：位置、直线运动与曲线运动、比快慢、运动的能量、过山车，配互动动画。">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="theme-motion" data-page="unit" data-md="拆书/第三单元-物体的运动.md">
+  <div class="progress-bar"><span></span></div>
+
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="logo">📚</span>
+      <span class="brand-text">科学拆书小课堂</span>
+    </a>
+    <nav class="topnav" aria-label="导航">
+      <a href="index.html">🏠 首页</a>
+      <a href="unit1.html">🌦️ 天气</a>
+      <a href="unit2.html">💧 水</a>
+      <a href="unit3.html" class="active">🏃 运动</a>
+    </nav>
+  </header>
+
+  <header class="unit-hero">
+    <div class="unit-floaties" aria-hidden="true">
+      <span>🏃</span><span>⚽</span><span>🎢</span><span>🚀</span>
+    </div>
+    <div class="unit-hero-inner">
+      <span class="unit-badge">第三单元 · 8 课</span>
+      <h1>物体的运动</h1>
+      <p class="unit-question">🏃 单元大问题：怎样描述运动？运动有哪些形式？怎样比较运动的快慢？</p>
+      <p class="unit-meta">当一回运动小侦探：说清位置、分清路线、比出快慢、找到能量，最后亲手搭一座“过山车”！</p>
+    </div>
+  </header>
+
+  <section class="lab" id="lab">
+    <div class="lab-head">🎮 动画小实验 <span class="pill">动手玩一玩</span></div>
+    <div class="demo-grid">
+
+      <div class="demo-card demo-wide" id="demo-race">
+        <h3>🏁 小球赛跑：谁更快？</h3>
+        <p class="demo-tip">选一种比法，再点“开始比赛”，看看红球和蓝球谁更快。</p>
+        <canvas id="race-canvas" width="600" height="280"></canvas>
+        <div class="demo-buttons">
+          <button class="demo-btn active" data-race-mode="same-distance">📏 相同距离比时间</button>
+          <button class="demo-btn" data-race-mode="same-time">⏱️ 相同时间比距离</button>
+          <button class="demo-btn solid" id="race-start">▶ 开始比赛</button>
+        </div>
+        <div class="demo-result" id="race-result">两个小球跑一样远，猜猜谁先到终点？点「开始比赛」！</div>
+      </div>
+
+      <div class="demo-card" id="demo-path">
+        <h3>🛤️ 小球走的是什么路线？</h3>
+        <p class="demo-tip">切换轨道，看看小球留下的彩色路线是直的还是弯的。</p>
+        <canvas id="path-canvas" width="600" height="270"></canvas>
+        <div class="demo-buttons">
+          <button class="demo-btn active" data-path-mode="straight">📏 直线轨道</button>
+          <button class="demo-btn" data-path-mode="curve">🌈 曲线轨道</button>
+          <button class="demo-btn" data-path-mode="push">🎯 桌面推出</button>
+        </div>
+        <div class="demo-result" id="path-result">直线轨道：小球的运动路线是一条直线，这叫直线运动。</div>
+      </div>
+
+      <div class="demo-card" id="demo-slope">
+        <h3>🎢 斜面越高，能量越大？</h3>
+        <p class="demo-tip">拖动滑块改变斜面高度，看看小球能把木块推多远。</p>
+        <canvas id="slope-canvas" width="600" height="290"></canvas>
+        <div class="demo-buttons">
+          <input type="range" id="slope-range" min="30" max="100" step="5" value="60" aria-label="拖动调节斜面高度">
+          <button class="demo-btn" id="slope-again">▶ 再试一次</button>
+        </div>
+        <div class="demo-result" id="slope-result">拖动滑块改变斜面高度，看看木块能滑多远！</div>
+      </div>
+
+    </div>
+  </section>
+
+  <main class="page">
+    <div class="content-layout">
+      <nav class="toc" id="toc" aria-label="本单元目录"></nav>
+      <article class="md-body" id="md-content">
+        <div class="loading">正在翻开课本…</div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="f-links">
+      <a href="index.html">🏠 返回首页</a>
+      <a href="unit1.html">🌦️ 第一单元 天气</a>
+      <a href="unit2.html">💧 第二单元 水</a>
+      <a href="拆书/第三单元-物体的运动.md">📝 本单元 Markdown</a>
+    </div>
+    <p>📚 《科学》三年级上册 · 第三单元 物体的运动 · 拆书小课堂</p>
+  </footer>
+
+  <button class="to-top" aria-label="回到顶部">↑</button>
+
+  <script src="assets/vendor/marked.min.js"></script>
+  <script src="assets/vendor/mermaid.min.js"></script>
+  <script src="assets/demos.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

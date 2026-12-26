@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第一单元 天气 · 科学三年级上册拆书</title>
+  <meta name="description" content="《科学》三年级上册第一单元《天气》拆书笔记：气温计、降水量、风、云、天气预报，配动画小实验和思维导图。">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="theme-weather" data-page="unit" data-md="拆书/第一单元-天气.md">
+  <div class="progress-bar"><span></span></div>
+
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="logo">📚</span>
+      <span class="brand-text">科学拆书小课堂</span>
+    </a>
+    <nav class="topnav" aria-label="导航">
+      <a href="index.html">🏠 首页</a>
+      <a href="unit1.html" class="active">🌦️ 天气</a>
+      <a href="unit2.html">💧 水</a>
+      <a href="unit3.html">🏃 运动</a>
+    </nav>
+  </header>
+
+  <header class="unit-hero">
+    <div class="unit-floaties" aria-hidden="true">
+      <span>☀️</span><span>🌧️</span><span>🌬️</span><span>☁️</span>
+    </div>
+    <div class="unit-hero-inner">
+      <span class="unit-badge">第一单元 · 8 课</span>
+      <h1>天气</h1>
+      <p class="unit-question">🌈 单元大问题：天气变化和什么有关？我们怎样观察、研究天气？</p>
+      <p class="unit-meta">小小气象员出发！认识气温计、自制雨量器、观测风、观察云，还要学会看懂天气预报。</p>
+    </div>
+  </header>
+
+  <section class="lab" id="lab">
+    <div class="lab-head">🎮 动画小实验 <span class="pill">动手玩一玩</span></div>
+    <div class="demo-grid">
+
+      <div class="demo-card" id="demo-thermometer">
+        <h3>🌡️ 气温计怎么读？</h3>
+        <p class="demo-tip">拖动滑块改变液柱高度，看看“读作”和“写作”有什么变化。</p>
+        <div class="thermo-stage">
+          <div class="thermo-visual">
+            <div class="thermo-tube"><div class="thermo-liquid" id="thermo-liquid" style="height:57%"></div></div>
+            <div class="thermo-bulb" id="thermo-bulb"></div>
+            <div class="thermo-ticks" id="thermo-ticks"></div>
+          </div>
+          <div class="thermo-panel">
+            <div class="thermo-temp" id="thermo-temp">20 ℃</div>
+            <div class="thermo-read" id="thermo-read">读作：二十摄氏度<br>写作：20 ℃</div>
+            <input type="range" id="thermo-range" min="-20" max="50" step="1" value="20" aria-label="拖动调节温度">
+            <button class="demo-btn solid" id="thermo-quiz">🎲 随机考考我</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="demo-card" id="demo-rain">
+        <h3>🌧️ 雨量器：今天下了多大的雨？</h3>
+        <p class="demo-tip">点“开始下雨”，雨水会收集到雨量器里，再看看是哪个等级。</p>
+        <div class="rain-stage">
+          <div class="rain-cloud" id="rain-cloud">☁️</div>
+          <div class="rain-drops" id="rain-drops"></div>
+          <div class="rain-gauge-wrap">
+            <div class="rain-gauge">
+              <div class="gauge-water" id="gauge-water"><span class="gauge-value" id="gauge-value">0 mm</span></div>
+            </div>
+            <div class="gauge-ticks" id="gauge-ticks"></div>
+          </div>
+        </div>
+        <div class="rain-controls">
+          <button class="demo-btn solid" id="rain-start">▶ 开始下雨</button>
+          <button class="demo-btn" id="rain-reset">↺ 倒掉重来</button>
+        </div>
+        <div class="demo-result" id="rain-result">等待下雨…</div>
+      </div>
+
+      <div class="demo-card demo-wide" id="demo-cloud">
+        <h3>☁️ 云量变变变</h3>
+        <p class="demo-tip">拖动滑块，让天空里的云变多或变少，看看天气从“晴”变成“多云”，再变成“阴”。</p>
+        <div class="cloud-stage">
+          <div class="cloud-sun" id="cloud-sun">☀️</div>
+          <div class="cloud-layer" id="cloud-layer">☁️☁️☁️</div>
+        </div>
+        <input type="range" id="cloud-range" min="0" max="100" value="8" aria-label="拖动改变云量">
+        <div class="cloud-label" id="cloud-label">☀️ 晴</div>
+      </div>
+
+    </div>
+  </section>
+
+  <main class="page">
+    <div class="content-layout">
+      <nav class="toc" id="toc" aria-label="本单元目录"></nav>
+      <article class="md-body" id="md-content">
+        <div class="loading">正在翻开课本…</div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="f-links">
+      <a href="index.html">🏠 返回首页</a>
+      <a href="unit2.html">💧 第二单元 水</a>
+      <a href="unit3.html">🏃 第三单元 物体的运动</a>
+      <a href="拆书/第一单元-天气.md">📝 本单元 Markdown</a>
+    </div>
+    <p>📚 《科学》三年级上册 · 第一单元 天气 · 拆书小课堂</p>
+  </footer>
+
+  <button class="to-top" aria-label="回到顶部">↑</button>
+
+  <script src="assets/vendor/marked.min.js"></script>
+  <script src="assets/vendor/mermaid.min.js"></script>
+  <script src="assets/demos.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
